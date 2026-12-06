@@ -1,0 +1,22 @@
+{
+  "exp_name": "A_baseline",
+  "tag": "tcn_rf13",
+  "model": "tcn",
+  "seed": 1,
+  "seq_len": 50,
+  "n_params": 44994,
+  "best_epoch": 1,
+  "epochs_run": 21,
+  "val_acc": 0.578125,
+  "test_acc": 0.4300000071525574,
+  "test_f1": 0.42719324690985827,
+  "test_loss": 0.7103813886642456,
+  "train_time_s": 2.273276899999928,
+  "sec_per_epoch": 0.10825128095237753,
+  "infer_ms_per_sample": 0.06409800000028554,
+  "peak_mem_mb": 443.640625,
+  "mem_kind": "cpu_rss_mb",
+  "test_acc__shuffle_time": 0.41999998688697815,
+  "test_acc__shuffle_channels": 0.47999998927116394,
+  "test_acc__drop_channels7": 0.44999998807907104
+}

@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "transformer_1000hz",
+  "model": "transformer",
+  "seed": 8,
+  "seq_len": 500,
+  "n_params": 121410,
+  "best_epoch": 24,
+  "epochs_run": 44,
+  "val_acc": 0.734375,
+  "test_acc": 0.6800000071525574,
+  "test_f1": 0.6798719487795117,
+  "test_loss": 0.9565126299858093,
+  "train_time_s": 14.07914349983912,
+  "sec_per_epoch": 0.31998053408725274,
+  "infer_ms_per_sample": 0.11505900009069592,
+  "peak_mem_mb": 473.51953125,
+  "mem_kind": "cpu_rss_mb"
+}

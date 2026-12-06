@@ -1,0 +1,10 @@
+torch>=2.0
+numpy
+scipy
+scikit-learn
+pandas
+aeon
+psutil
+matplotlib
+# chi can khi dung lai bao cao Word tu script (scripts/*report*, add_*.py)
+python-docx

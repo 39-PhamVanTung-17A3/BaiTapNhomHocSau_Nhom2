@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_smoke_test",
+  "tag": "tcn_L50",
+  "model": "tcn",
+  "seed": 0,
+  "seq_len": 50,
+  "n_params": 94914,
+  "best_epoch": 1,
+  "epochs_run": 2,
+  "val_acc": 0.5,
+  "test_acc": 0.5699999928474426,
+  "test_f1": 0.568922305764411,
+  "test_loss": 0.6646130084991455,
+  "train_time_s": 0.6187111000181176,
+  "sec_per_epoch": 0.3093555500090588,
+  "infer_ms_per_sample": 0.16989900032058358,
+  "peak_mem_mb": 442.17578125,
+  "mem_kind": "cpu_rss_mb"
+}

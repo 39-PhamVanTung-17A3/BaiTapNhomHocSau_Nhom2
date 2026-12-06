@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "lstm_1000hz_gpu",
+  "model": "lstm",
+  "seed": 8,
+  "seq_len": 500,
+  "n_params": 147714,
+  "best_epoch": 48,
+  "epochs_run": 68,
+  "val_acc": 0.765625,
+  "test_acc": 0.6899999976158142,
+  "test_f1": 0.6897207486738064,
+  "test_loss": 1.3040722608566284,
+  "train_time_s": 5.170046000003822,
+  "sec_per_epoch": 0.07603008823535032,
+  "infer_ms_per_sample": 0.1722550000067713,
+  "peak_mem_mb": 460.8876953125,
+  "mem_kind": "cuda_peak_mb"
+}

@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_length_sweep_official",
+  "tag": "transformer_L200",
+  "model": "transformer",
+  "seed": 3,
+  "seq_len": 200,
+  "n_params": 119490,
+  "best_epoch": 7,
+  "epochs_run": 27,
+  "val_acc": 0.671875,
+  "test_acc": 0.6200000047683716,
+  "test_f1": 0.6186270574066639,
+  "test_loss": 0.6848416924476624,
+  "train_time_s": 5.9618393999408,
+  "sec_per_epoch": 0.22080886666447408,
+  "infer_ms_per_sample": 0.06540700036566705,
+  "peak_mem_mb": 498.796875,
+  "mem_kind": "cpu_rss_mb"
+}

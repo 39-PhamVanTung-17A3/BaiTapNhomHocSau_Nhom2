@@ -1,0 +1,23 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "cnn_ci_1000hz_gpu_verified",
+  "model": "cnn_ci",
+  "seed": 1,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu126",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "seq_len": 500,
+  "n_params": 29964,
+  "best_epoch": 38,
+  "epochs_run": 58,
+  "val_acc": 0.703125,
+  "test_acc": 0.5699999928474426,
+  "test_f1": 0.5699569956995699,
+  "test_loss": 0.758505642414093,
+  "train_time_s": 26.156350599994767,
+  "sec_per_epoch": 0.4509715620688753,
+  "infer_ms_per_sample": 0.8014360000015586,
+  "peak_mem_mb": 1552.00341796875,
+  "mem_kind": "cuda_peak_mb"
+}

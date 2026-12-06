@@ -1,0 +1,241 @@
+  [fcn_1000hz_local s0] ep10 val_acc=0.641 best=0.688@6
+  [fcn_1000hz_local s0] ep20 val_acc=0.625 best=0.688@6
+  [fcn_1000hz_local s0] ep30 val_acc=0.609 best=0.734@26
+  [fcn_1000hz_local s0] ep40 val_acc=0.688 best=0.766@31
+  [fcn_1000hz_local s0] ep50 val_acc=0.719 best=0.766@31
+  [fcn_1000hz_local s0] ep60 val_acc=0.719 best=0.781@51
+  [fcn_1000hz_local s0] ep70 val_acc=0.750 best=0.781@51
+seed 0: val=0.781 test_acc=0.710 f1=0.705 params=29954 t/ep=0.51s mem=437MB
+  [fcn_1000hz_local s1] ep10 val_acc=0.625 best=0.625@10
+  [fcn_1000hz_local s1] ep20 val_acc=0.750 best=0.750@20
+  [fcn_1000hz_local s1] ep30 val_acc=0.641 best=0.750@20
+seed 1: val=0.750 test_acc=0.650 f1=0.647 params=29954 t/ep=0.52s mem=456MB
+  [fcn_1000hz_local s2] ep10 val_acc=0.578 best=0.703@7
+  [fcn_1000hz_local s2] ep20 val_acc=0.625 best=0.703@17
+  [fcn_1000hz_local s2] ep30 val_acc=0.672 best=0.750@24
+  [fcn_1000hz_local s2] ep40 val_acc=0.734 best=0.750@24
+seed 2: val=0.750 test_acc=0.660 f1=0.657 params=29954 t/ep=0.51s mem=456MB
+  [fcn_1000hz_local s3] ep10 val_acc=0.656 best=0.688@8
+  [fcn_1000hz_local s3] ep20 val_acc=0.609 best=0.719@14
+  [fcn_1000hz_local s3] ep30 val_acc=0.672 best=0.719@14
+seed 3: val=0.719 test_acc=0.690 f1=0.686 params=29954 t/ep=0.99s mem=460MB
+  [fcn_1000hz_local s4] ep10 val_acc=0.594 best=0.625@8
+  [fcn_1000hz_local s4] ep20 val_acc=0.625 best=0.719@15
+  [fcn_1000hz_local s4] ep30 val_acc=0.656 best=0.719@26
+  [fcn_1000hz_local s4] ep40 val_acc=0.672 best=0.734@37
+  [fcn_1000hz_local s4] ep50 val_acc=0.719 best=0.734@37
+seed 4: val=0.734 test_acc=0.720 f1=0.720 params=29954 t/ep=0.79s mem=186MB
+  [fcn_1000hz_local s5] ep10 val_acc=0.672 best=0.672@10
+  [fcn_1000hz_local s5] ep20 val_acc=0.656 best=0.734@19
+  [fcn_1000hz_local s5] ep30 val_acc=0.688 best=0.734@19
+seed 5: val=0.734 test_acc=0.680 f1=0.680 params=29954 t/ep=1.04s mem=146MB
+  [fcn_1000hz_local s6] ep10 val_acc=0.625 best=0.656@6
+  [fcn_1000hz_local s6] ep20 val_acc=0.656 best=0.734@16
+  [fcn_1000hz_local s6] ep30 val_acc=0.688 best=0.734@16
+seed 6: val=0.734 test_acc=0.690 f1=0.681 params=29954 t/ep=1.07s mem=135MB
+  [fcn_1000hz_local s7] ep10 val_acc=0.625 best=0.625@10
+  [fcn_1000hz_local s7] ep20 val_acc=0.609 best=0.703@18
+  [fcn_1000hz_local s7] ep30 val_acc=0.750 best=0.750@26
+  [fcn_1000hz_local s7] ep40 val_acc=0.703 best=0.781@31
+  [fcn_1000hz_local s7] ep50 val_acc=0.641 best=0.781@31
+seed 7: val=0.781 test_acc=0.650 f1=0.650 params=29954 t/ep=0.85s mem=135MB
+  [fcn_1000hz_local s8] ep10 val_acc=0.672 best=0.688@9
+  [fcn_1000hz_local s8] ep20 val_acc=0.625 best=0.703@19
+  [fcn_1000hz_local s8] ep30 val_acc=0.656 best=0.719@21
+  [fcn_1000hz_local s8] ep40 val_acc=0.594 best=0.719@21
+seed 8: val=0.719 test_acc=0.690 f1=0.690 params=29954 t/ep=0.84s mem=138MB
+  [fcn_1000hz_local s9] ep10 val_acc=0.578 best=0.625@8
+  [fcn_1000hz_local s9] ep20 val_acc=0.641 best=0.656@13
+  [fcn_1000hz_local s9] ep30 val_acc=0.656 best=0.750@29
+  [fcn_1000hz_local s9] ep40 val_acc=0.688 best=0.750@29
+seed 9: val=0.750 test_acc=0.690 f1=0.687 params=29954 t/ep=0.81s mem=138MB
+==> fcn_1000hz_local: test acc = 0.6830 ± 0.0236 (n=10)
+  [cnn_ci_1000hz s0] ep10 val_acc=0.500 best=0.594@1
+  [cnn_ci_1000hz s0] ep20 val_acc=0.547 best=0.625@12
+  [cnn_ci_1000hz s0] ep30 val_acc=0.500 best=0.641@22
+  [cnn_ci_1000hz s0] ep40 val_acc=0.641 best=0.656@38
+  [cnn_ci_1000hz s0] ep50 val_acc=0.609 best=0.656@38
+seed 0: val=0.656 test_acc=0.600 f1=0.599 params=29964 t/ep=12.22s mem=391MB
+  [cnn_ci_1000hz s1] ep10 val_acc=0.531 best=0.594@6
+  [cnn_ci_1000hz s1] ep20 val_acc=0.516 best=0.594@6
+seed 1: val=0.594 test_acc=0.570 f1=0.557 params=29964 t/ep=13.72s mem=364MB
+  [cnn_ci_1000hz s2] ep10 val_acc=0.516 best=0.594@6
+  [cnn_ci_1000hz s2] ep20 val_acc=0.516 best=0.594@6
+seed 2: val=0.594 test_acc=0.620 f1=0.620 params=29964 t/ep=11.75s mem=353MB
+  [cnn_ci_1000hz s3] ep10 val_acc=0.578 best=0.609@8
+  [cnn_ci_1000hz s3] ep20 val_acc=0.484 best=0.641@14
+  [cnn_ci_1000hz s3] ep30 val_acc=0.594 best=0.641@14
+seed 3: val=0.641 test_acc=0.520 f1=0.520 params=29964 t/ep=14.38s mem=348MB
+  [cnn_ci_1000hz s4] ep10 val_acc=0.500 best=0.516@6
+  [cnn_ci_1000hz s4] ep20 val_acc=0.500 best=0.625@14
+  [cnn_ci_1000hz s4] ep30 val_acc=0.562 best=0.625@14
+seed 4: val=0.625 test_acc=0.570 f1=0.570 params=29964 t/ep=15.50s mem=337MB
+  [cnn_ci_1000hz s5] ep10 val_acc=0.578 best=0.578@9
+  [cnn_ci_1000hz s5] ep20 val_acc=0.547 best=0.609@16
+  [cnn_ci_1000hz s5] ep30 val_acc=0.547 best=0.625@22
+  [cnn_ci_1000hz s5] ep40 val_acc=0.594 best=0.625@38
+  [cnn_ci_1000hz s5] ep50 val_acc=0.516 best=0.641@47
+  [cnn_ci_1000hz s5] ep60 val_acc=0.547 best=0.641@54
+  [cnn_ci_1000hz s5] ep70 val_acc=0.562 best=0.641@54
+seed 5: val=0.641 test_acc=0.620 f1=0.620 params=29964 t/ep=15.93s mem=337MB
+  [cnn_ci_1000hz s6] ep10 val_acc=0.516 best=0.609@7
+  [cnn_ci_1000hz s6] ep20 val_acc=0.531 best=0.672@13
+  [cnn_ci_1000hz s6] ep30 val_acc=0.594 best=0.672@13
+seed 6: val=0.672 test_acc=0.530 f1=0.519 params=29964 t/ep=15.37s mem=337MB
+  [cnn_ci_1000hz s7] ep10 val_acc=0.609 best=0.609@10
+  [cnn_ci_1000hz s7] ep20 val_acc=0.562 best=0.609@10
+  [cnn_ci_1000hz s7] ep30 val_acc=0.547 best=0.672@21
+  [cnn_ci_1000hz s7] ep40 val_acc=0.609 best=0.672@31
+  [cnn_ci_1000hz s7] ep50 val_acc=0.531 best=0.672@31
+seed 7: val=0.672 test_acc=0.600 f1=0.599 params=29964 t/ep=15.17s mem=337MB
+  [cnn_ci_1000hz s8] ep10 val_acc=0.500 best=0.547@5
+  [cnn_ci_1000hz s8] ep20 val_acc=0.469 best=0.609@17
+  [cnn_ci_1000hz s8] ep30 val_acc=0.578 best=0.609@17
+  [cnn_ci_1000hz s8] ep40 val_acc=0.516 best=0.656@36
+  [cnn_ci_1000hz s8] ep50 val_acc=0.562 best=0.688@42
+  [cnn_ci_1000hz s8] ep60 val_acc=0.609 best=0.688@42
+seed 8: val=0.688 test_acc=0.660 f1=0.660 params=29964 t/ep=16.11s mem=339MB
+  [cnn_ci_1000hz s9] ep10 val_acc=0.516 best=0.594@5
+  [cnn_ci_1000hz s9] ep20 val_acc=0.531 best=0.672@18
+  [cnn_ci_1000hz s9] ep30 val_acc=0.547 best=0.672@18
+seed 9: val=0.672 test_acc=0.570 f1=0.568 params=29964 t/ep=15.21s mem=346MB
+==> cnn_ci_1000hz: test acc = 0.5860 ± 0.0427 (n=10)
+fcn_1000hz_local seed0 baseline: acc=0.7100 f1=0.7050
+fcn_1000hz_local seed0 shuffle_time: acc=0.7000 f1=0.6940
+fcn_1000hz_local seed0 reverse_time: acc=0.7100 f1=0.7050
+fcn_1000hz_local seed0 shuffle_time_blocks10: acc=0.7100 f1=0.7050
+fcn_1000hz_local seed0 shuffle_channels: acc=0.5000 f1=0.5000
+fcn_1000hz_local seed0 drop_channels7: acc=0.5100 f1=0.5076
+fcn_1000hz_local seed1 baseline: acc=0.6500 f1=0.6471
+fcn_1000hz_local seed1 shuffle_time: acc=0.6900 f1=0.6897
+fcn_1000hz_local seed1 reverse_time: acc=0.6400 f1=0.6377
+fcn_1000hz_local seed1 shuffle_time_blocks10: acc=0.6500 f1=0.6471
+fcn_1000hz_local seed1 shuffle_channels: acc=0.4500 f1=0.4486
+fcn_1000hz_local seed1 drop_channels7: acc=0.5500 f1=0.5496
+fcn_1000hz_local seed2 baseline: acc=0.6600 f1=0.6566
+fcn_1000hz_local seed2 shuffle_time: acc=0.6300 f1=0.6282
+fcn_1000hz_local seed2 reverse_time: acc=0.6600 f1=0.6566
+fcn_1000hz_local seed2 shuffle_time_blocks10: acc=0.6600 f1=0.6566
+fcn_1000hz_local seed2 shuffle_channels: acc=0.5000 f1=0.5000
+fcn_1000hz_local seed2 drop_channels7: acc=0.5900 f1=0.5830
+fcn_1000hz_local seed3 baseline: acc=0.6900 f1=0.6862
+fcn_1000hz_local seed3 shuffle_time: acc=0.6600 f1=0.6599
+fcn_1000hz_local seed3 reverse_time: acc=0.6900 f1=0.6862
+fcn_1000hz_local seed3 shuffle_time_blocks10: acc=0.6900 f1=0.6862
+fcn_1000hz_local seed3 shuffle_channels: acc=0.5200 f1=0.5183
+fcn_1000hz_local seed3 drop_channels7: acc=0.6400 f1=0.6400
+fcn_1000hz_local seed4 baseline: acc=0.7200 f1=0.7196
+fcn_1000hz_local seed4 shuffle_time: acc=0.7000 f1=0.6981
+fcn_1000hz_local seed4 reverse_time: acc=0.7200 f1=0.7196
+fcn_1000hz_local seed4 shuffle_time_blocks10: acc=0.7100 f1=0.7097
+fcn_1000hz_local seed4 shuffle_channels: acc=0.4500 f1=0.4495
+fcn_1000hz_local seed4 drop_channels7: acc=0.5800 f1=0.5739
+fcn_1000hz_local seed5 baseline: acc=0.6800 f1=0.6799
+fcn_1000hz_local seed5 shuffle_time: acc=0.6500 f1=0.6500
+fcn_1000hz_local seed5 reverse_time: acc=0.6700 f1=0.6700
+fcn_1000hz_local seed5 shuffle_time_blocks10: acc=0.6700 f1=0.6700
+fcn_1000hz_local seed5 shuffle_channels: acc=0.5300 f1=0.5296
+fcn_1000hz_local seed5 drop_channels7: acc=0.6100 f1=0.5984
+fcn_1000hz_local seed6 baseline: acc=0.6900 f1=0.6808
+fcn_1000hz_local seed6 shuffle_time: acc=0.7000 f1=0.6940
+fcn_1000hz_local seed6 reverse_time: acc=0.6900 f1=0.6808
+fcn_1000hz_local seed6 shuffle_time_blocks10: acc=0.6900 f1=0.6808
+fcn_1000hz_local seed6 shuffle_channels: acc=0.5800 f1=0.5785
+fcn_1000hz_local seed6 drop_channels7: acc=0.7100 f1=0.7086
+fcn_1000hz_local seed7 baseline: acc=0.6500 f1=0.6500
+fcn_1000hz_local seed7 shuffle_time: acc=0.6500 f1=0.6491
+fcn_1000hz_local seed7 reverse_time: acc=0.6500 f1=0.6500
+fcn_1000hz_local seed7 shuffle_time_blocks10: acc=0.6500 f1=0.6500
+fcn_1000hz_local seed7 shuffle_channels: acc=0.5100 f1=0.5060
+fcn_1000hz_local seed7 drop_channels7: acc=0.4900 f1=0.4895
+fcn_1000hz_local seed8 baseline: acc=0.6900 f1=0.6897
+fcn_1000hz_local seed8 shuffle_time: acc=0.7200 f1=0.7196
+fcn_1000hz_local seed8 reverse_time: acc=0.6900 f1=0.6897
+fcn_1000hz_local seed8 shuffle_time_blocks10: acc=0.6900 f1=0.6897
+fcn_1000hz_local seed8 shuffle_channels: acc=0.4900 f1=0.4895
+fcn_1000hz_local seed8 drop_channels7: acc=0.6400 f1=0.6387
+fcn_1000hz_local seed9 baseline: acc=0.6900 f1=0.6875
+fcn_1000hz_local seed9 shuffle_time: acc=0.6800 f1=0.6768
+fcn_1000hz_local seed9 reverse_time: acc=0.6900 f1=0.6875
+fcn_1000hz_local seed9 shuffle_time_blocks10: acc=0.6900 f1=0.6875
+fcn_1000hz_local seed9 shuffle_channels: acc=0.5300 f1=0.5296
+fcn_1000hz_local seed9 drop_channels7: acc=0.5800 f1=0.5798
+
+SUMMARY
+       model          perturbation  acc_mean   acc_sd  f1_mean    f1_sd  n
+fcn_example              baseline     0.683 0.023594 0.680228 0.023357 10
+fcn_example        drop_channels7     0.590 0.064979 0.586903 0.064838 10
+fcn_example          reverse_time     0.681 0.025582 0.678291 0.025151 10
+fcn_example      shuffle_channels     0.506 0.038644 0.504957 0.038488 10
+fcn_example          shuffle_time     0.678 0.028983 0.675924 0.028222 10
+fcn_example shuffle_time_blocks10     0.681 0.022336 0.678256 0.021860 10
+cnn_ci_1000hz seed0 baseline: acc=0.6000 f1=0.5994
+cnn_ci_1000hz seed0 shuffle_time: acc=0.5900 f1=0.5850
+cnn_ci_1000hz seed0 reverse_time: acc=0.6000 f1=0.5994
+cnn_ci_1000hz seed0 shuffle_time_blocks10: acc=0.6000 f1=0.5994
+cnn_ci_1000hz seed0 shuffle_channels: acc=0.5500 f1=0.5463
+cnn_ci_1000hz seed0 drop_channels7: acc=0.5200 f1=0.5169
+cnn_ci_1000hz seed1 baseline: acc=0.5700 f1=0.5572
+cnn_ci_1000hz seed1 shuffle_time: acc=0.5100 f1=0.4715
+cnn_ci_1000hz seed1 reverse_time: acc=0.5700 f1=0.5572
+cnn_ci_1000hz seed1 shuffle_time_blocks10: acc=0.5600 f1=0.5453
+cnn_ci_1000hz seed1 shuffle_channels: acc=0.4800 f1=0.4792
+cnn_ci_1000hz seed1 drop_channels7: acc=0.5200 f1=0.5104
+cnn_ci_1000hz seed2 baseline: acc=0.6200 f1=0.6200
+cnn_ci_1000hz seed2 shuffle_time: acc=0.5900 f1=0.5900
+cnn_ci_1000hz seed2 reverse_time: acc=0.6200 f1=0.6200
+cnn_ci_1000hz seed2 shuffle_time_blocks10: acc=0.6100 f1=0.6100
+cnn_ci_1000hz seed2 shuffle_channels: acc=0.4800 f1=0.4781
+cnn_ci_1000hz seed2 drop_channels7: acc=0.5800 f1=0.5758
+cnn_ci_1000hz seed3 baseline: acc=0.5200 f1=0.5198
+cnn_ci_1000hz seed3 shuffle_time: acc=0.5400 f1=0.5370
+cnn_ci_1000hz seed3 reverse_time: acc=0.5200 f1=0.5198
+cnn_ci_1000hz seed3 shuffle_time_blocks10: acc=0.5300 f1=0.5300
+cnn_ci_1000hz seed3 shuffle_channels: acc=0.5400 f1=0.5279
+cnn_ci_1000hz seed3 drop_channels7: acc=0.5600 f1=0.5600
+cnn_ci_1000hz seed4 baseline: acc=0.5700 f1=0.5700
+cnn_ci_1000hz seed4 shuffle_time: acc=0.5200 f1=0.4956
+cnn_ci_1000hz seed4 reverse_time: acc=0.5600 f1=0.5600
+cnn_ci_1000hz seed4 shuffle_time_blocks10: acc=0.5500 f1=0.5500
+cnn_ci_1000hz seed4 shuffle_channels: acc=0.4900 f1=0.4432
+cnn_ci_1000hz seed4 drop_channels7: acc=0.5200 f1=0.5192
+cnn_ci_1000hz seed5 baseline: acc=0.6200 f1=0.6198
+cnn_ci_1000hz seed5 shuffle_time: acc=0.5800 f1=0.5385
+cnn_ci_1000hz seed5 reverse_time: acc=0.6200 f1=0.6200
+cnn_ci_1000hz seed5 shuffle_time_blocks10: acc=0.6200 f1=0.6194
+cnn_ci_1000hz seed5 shuffle_channels: acc=0.5000 f1=0.4927
+cnn_ci_1000hz seed5 drop_channels7: acc=0.5800 f1=0.5739
+cnn_ci_1000hz seed6 baseline: acc=0.5300 f1=0.5192
+cnn_ci_1000hz seed6 shuffle_time: acc=0.5700 f1=0.5665
+cnn_ci_1000hz seed6 reverse_time: acc=0.5300 f1=0.5192
+cnn_ci_1000hz seed6 shuffle_time_blocks10: acc=0.5600 f1=0.5536
+cnn_ci_1000hz seed6 shuffle_channels: acc=0.5600 f1=0.5281
+cnn_ci_1000hz seed6 drop_channels7: acc=0.5900 f1=0.5671
+cnn_ci_1000hz seed7 baseline: acc=0.6000 f1=0.5986
+cnn_ci_1000hz seed7 shuffle_time: acc=0.6000 f1=0.5960
+cnn_ci_1000hz seed7 reverse_time: acc=0.5900 f1=0.5880
+cnn_ci_1000hz seed7 shuffle_time_blocks10: acc=0.6100 f1=0.6090
+cnn_ci_1000hz seed7 shuffle_channels: acc=0.4900 f1=0.4748
+cnn_ci_1000hz seed7 drop_channels7: acc=0.4000 f1=0.3998
+cnn_ci_1000hz seed8 baseline: acc=0.6600 f1=0.6599
+cnn_ci_1000hz seed8 shuffle_time: acc=0.6200 f1=0.6194
+cnn_ci_1000hz seed8 reverse_time: acc=0.6600 f1=0.6599
+cnn_ci_1000hz seed8 shuffle_time_blocks10: acc=0.6600 f1=0.6599
+cnn_ci_1000hz seed8 shuffle_channels: acc=0.4900 f1=0.4875
+cnn_ci_1000hz seed8 drop_channels7: acc=0.6100 f1=0.6081
+cnn_ci_1000hz seed9 baseline: acc=0.5700 f1=0.5679
+cnn_ci_1000hz seed9 shuffle_time: acc=0.5500 f1=0.5249
+cnn_ci_1000hz seed9 reverse_time: acc=0.5700 f1=0.5679
+cnn_ci_1000hz seed9 shuffle_time_blocks10: acc=0.5700 f1=0.5679
+cnn_ci_1000hz seed9 shuffle_channels: acc=0.5200 f1=0.5198
+cnn_ci_1000hz seed9 drop_channels7: acc=0.6400 f1=0.6394
+
+SUMMARY
+  model          perturbation  acc_mean   acc_sd  f1_mean    f1_sd  n
+cnn_ci              baseline     0.586 0.042740 0.583166 0.045061 10
+cnn_ci        drop_channels7     0.552 0.066966 0.547053 0.065904 10
+cnn_ci          reverse_time     0.584 0.042999 0.581128 0.045206 10
+cnn_ci      shuffle_channels     0.510 0.030185 0.497761 0.031699 10
+cnn_ci          shuffle_time     0.567 0.035917 0.552420 0.047166 10
+cnn_ci shuffle_time_blocks10     0.587 0.039455 0.584423 0.041242 10
+DONE_ALL

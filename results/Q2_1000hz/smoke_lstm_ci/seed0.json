@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "smoke_lstm_ci",
+  "model": "lstm_ci",
+  "seed": 0,
+  "seq_len": 500,
+  "n_params": 149426,
+  "best_epoch": 1,
+  "epochs_run": 2,
+  "val_acc": 0.53125,
+  "test_acc": 0.46000000834465027,
+  "test_f1": 0.39839572192513373,
+  "test_loss": 0.6999362111091614,
+  "train_time_s": 4.049805599997853,
+  "sec_per_epoch": 2.0249027999989266,
+  "infer_ms_per_sample": 1.8112370000017108,
+  "peak_mem_mb": 3340.9296875,
+  "mem_kind": "cuda_peak_mb"
+}

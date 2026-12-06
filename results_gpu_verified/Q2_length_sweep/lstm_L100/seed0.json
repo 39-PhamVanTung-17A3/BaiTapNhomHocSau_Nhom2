@@ -1,0 +1,23 @@
+{
+  "exp_name": "Q2_length_sweep",
+  "tag": "lstm_L100",
+  "model": "lstm",
+  "seed": 0,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu126",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "seq_len": 100,
+  "n_params": 147714,
+  "best_epoch": 14,
+  "epochs_run": 34,
+  "val_acc": 0.765625,
+  "test_acc": 0.75,
+  "test_f1": 0.7487689679429204,
+  "test_loss": 0.586925745010376,
+  "train_time_s": 2.806172800004788,
+  "sec_per_epoch": 0.08253449411778788,
+  "infer_ms_per_sample": 0.07303300000785384,
+  "peak_mem_mb": 135.3125,
+  "mem_kind": "cuda_peak_mb"
+}

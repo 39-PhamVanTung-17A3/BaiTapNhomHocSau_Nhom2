@@ -1,0 +1,23 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "transformer_1000hz_gpu_verified",
+  "model": "transformer",
+  "seed": 3,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu126",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "seq_len": 500,
+  "n_params": 121410,
+  "best_epoch": 4,
+  "epochs_run": 24,
+  "val_acc": 0.671875,
+  "test_acc": 0.550000011920929,
+  "test_f1": 0.5495946351716545,
+  "test_loss": 0.68304842710495,
+  "train_time_s": 5.565762300000642,
+  "sec_per_epoch": 0.23190676250002676,
+  "infer_ms_per_sample": 0.13226199998825905,
+  "peak_mem_mb": 34.42529296875,
+  "mem_kind": "cuda_peak_mb"
+}

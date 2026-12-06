@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_length_sweep_official",
+  "tag": "lstm_L500",
+  "model": "lstm",
+  "seed": 6,
+  "seq_len": 500,
+  "n_params": 147714,
+  "best_epoch": 18,
+  "epochs_run": 38,
+  "val_acc": 0.703125,
+  "test_acc": 0.6899999976158142,
+  "test_f1": 0.6892230576441103,
+  "test_loss": 0.6739054322242737,
+  "train_time_s": 650.8957800996723,
+  "sec_per_epoch": 17.12883631841243,
+  "infer_ms_per_sample": 1.1463550000917166,
+  "peak_mem_mb": 616.01953125,
+  "mem_kind": "cpu_rss_mb"
+}

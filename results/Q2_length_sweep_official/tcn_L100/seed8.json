@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_length_sweep_official",
+  "tag": "tcn_L100",
+  "model": "tcn",
+  "seed": 8,
+  "seq_len": 100,
+  "n_params": 94914,
+  "best_epoch": 52,
+  "epochs_run": 72,
+  "val_acc": 0.734375,
+  "test_acc": 0.6399999856948853,
+  "test_f1": 0.6363636363636364,
+  "test_loss": 1.2941136360168457,
+  "train_time_s": 32.713079599896446,
+  "sec_per_epoch": 0.45434832777633954,
+  "infer_ms_per_sample": 0.21615500038024038,
+  "peak_mem_mb": 489.15234375,
+  "mem_kind": "cpu_rss_mb"
+}

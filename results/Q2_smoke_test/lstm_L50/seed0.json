@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_smoke_test",
+  "tag": "lstm_L50",
+  "model": "lstm",
+  "seed": 0,
+  "seq_len": 50,
+  "n_params": 147714,
+  "best_epoch": 2,
+  "epochs_run": 2,
+  "val_acc": 0.59375,
+  "test_acc": 0.5299999713897705,
+  "test_f1": 0.5219204557013528,
+  "test_loss": 0.6960516571998596,
+  "train_time_s": 0.9030979000381194,
+  "sec_per_epoch": 0.4515489500190597,
+  "infer_ms_per_sample": 0.17881200008559972,
+  "peak_mem_mb": 450.49609375,
+  "mem_kind": "cpu_rss_mb"
+}

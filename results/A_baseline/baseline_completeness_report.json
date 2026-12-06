@@ -1,0 +1,12 @@
+{
+  "experiment": "A_baseline",
+  "complete": true,
+  "expected_runs": 120,
+  "json_runs": 120,
+  "expected_models": 12,
+  "observed_models": 12,
+  "summary_rows": 12,
+  "pairwise_tests": 66,
+  "statistical_method": "Paired t-test across matching seed IDs; Holm correction across 66 pairwise comparisons.",
+  "caution": "Seed-paired tests are descriptive evidence only if seeds correspond to comparable stochastic runs. All models share the same held-out test set, so per-example paired tests (e.g. McNemar/bootstrap) may also be appropriate."
+}

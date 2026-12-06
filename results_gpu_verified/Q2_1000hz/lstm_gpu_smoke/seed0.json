@@ -1,0 +1,23 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "lstm_gpu_smoke",
+  "model": "lstm",
+  "seed": 0,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu126",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "seq_len": 500,
+  "n_params": 147714,
+  "best_epoch": 3,
+  "epochs_run": 3,
+  "val_acc": 0.609375,
+  "test_acc": 0.49000000953674316,
+  "test_f1": 0.48748869460355737,
+  "test_loss": 0.6922757625579834,
+  "train_time_s": 0.7312724999974307,
+  "sec_per_epoch": 0.24375749999914356,
+  "infer_ms_per_sample": 0.22787499998230487,
+  "peak_mem_mb": 460.8876953125,
+  "mem_kind": "cuda_peak_mb"
+}

@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "cnn_ci_1000hz",
+  "model": "cnn_ci",
+  "seed": 5,
+  "seq_len": 500,
+  "n_params": 29964,
+  "best_epoch": 54,
+  "epochs_run": 74,
+  "val_acc": 0.640625,
+  "test_acc": 0.6200000047683716,
+  "test_f1": 0.6198479391756703,
+  "test_loss": 0.7530319094657898,
+  "train_time_s": 1179.0926023000065,
+  "sec_per_epoch": 15.933683814864953,
+  "infer_ms_per_sample": 30.87143199998536,
+  "peak_mem_mb": 337.01171875,
+  "mem_kind": "cpu_rss_mb"
+}

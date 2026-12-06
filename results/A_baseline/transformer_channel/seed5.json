@@ -1,0 +1,22 @@
+{
+  "exp_name": "A_baseline",
+  "tag": "transformer_channel",
+  "model": "transformer_channel",
+  "seed": 5,
+  "seq_len": 50,
+  "n_params": 105282,
+  "best_epoch": 12,
+  "epochs_run": 32,
+  "val_acc": 0.640625,
+  "test_acc": 0.5199999809265137,
+  "test_f1": 0.5182657567242072,
+  "test_loss": 0.7477024793624878,
+  "train_time_s": 5.794915100000253,
+  "sec_per_epoch": 0.1810910968750079,
+  "infer_ms_per_sample": 0.07058699999561213,
+  "peak_mem_mb": 454.83203125,
+  "mem_kind": "cpu_rss_mb",
+  "test_acc__shuffle_time": 0.5400000214576721,
+  "test_acc__shuffle_channels": 0.5299999713897705,
+  "test_acc__drop_channels7": 0.550000011920929
+}

@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_smoke_test",
+  "tag": "transformer_no_attention_L50",
+  "model": "transformer_no_attention",
+  "seed": 0,
+  "seq_len": 50,
+  "n_params": 34818,
+  "best_epoch": 2,
+  "epochs_run": 2,
+  "val_acc": 0.546875,
+  "test_acc": 0.49000000953674316,
+  "test_f1": 0.4895405865278751,
+  "test_loss": 0.6990068554878235,
+  "train_time_s": 0.07944220001809299,
+  "sec_per_epoch": 0.039721100009046495,
+  "infer_ms_per_sample": 0.027640999760478735,
+  "peak_mem_mb": 417.984375,
+  "mem_kind": "cpu_rss_mb"
+}

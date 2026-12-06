@@ -1,0 +1,6 @@
+,shuffle_time,shuffle_time_blocks10,reverse_time,shuffle_channels,drop_channels7
+FCN,0.5437,0.1679,0.1679,0.0,0.0012
+CNN-CI,0.0913,0.8227,0.1679,0.0049,0.2047
+BiLSTM,0.0001,0.0005,0.0,0.0,0.0034
+BiLSTM-CI,0.9604,0.0285,0.0006,0.0001,0.1382
+Transformer,0.1629,0.5505,0.1188,0.001,1.0

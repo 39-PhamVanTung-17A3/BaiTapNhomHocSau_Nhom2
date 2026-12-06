@@ -1,0 +1,75 @@
+{
+  "train": {
+    "split": "train",
+    "shape": [
+      316,
+      28,
+      500
+    ],
+    "dtype": "float32",
+    "nan_count": 0,
+    "inf_count": 0,
+    "finite_fraction": 1.0,
+    "global_mean": 24.04638671875,
+    "global_std": 41.527896881103516,
+    "global_min": -191.39999389648438,
+    "global_max": 205.10000610351562,
+    "class_distribution": {
+      "0": 159,
+      "1": 157
+    }
+  },
+  "test": {
+    "split": "test",
+    "shape": [
+      100,
+      28,
+      500
+    ],
+    "dtype": "float32",
+    "nan_count": 0,
+    "inf_count": 0,
+    "finite_fraction": 1.0,
+    "global_mean": 21.689834594726562,
+    "global_std": 40.8474006652832,
+    "global_min": -150.1999969482422,
+    "global_max": 224.0,
+    "class_distribution": {
+      "0": 49,
+      "1": 51
+    }
+  },
+  "channels": [
+    "F3",
+    "F1",
+    "Fz",
+    "F2",
+    "F4",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCz",
+    "FC2",
+    "FC4",
+    "FC6",
+    "C5",
+    "C3",
+    "C1",
+    "Cz",
+    "C2",
+    "C4",
+    "C6",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPz",
+    "CP2",
+    "CP4",
+    "CP6",
+    "O1",
+    "O2"
+  ],
+  "sampling_rate_hz": 1000,
+  "nominal_timesteps": 500,
+  "caution": "Signal correspondence/preprocessing relative to the 100Hz version has not been established."
+}

@@ -1,0 +1,22 @@
+{
+  "exp_name": "A_baseline",
+  "tag": "fcn_example",
+  "model": "fcn_example",
+  "seed": 0,
+  "seq_len": 50,
+  "n_params": 29954,
+  "best_epoch": 1,
+  "epochs_run": 21,
+  "val_acc": 0.546875,
+  "test_acc": 0.5400000214576721,
+  "test_f1": 0.5008680555555556,
+  "test_loss": 0.6859403252601624,
+  "train_time_s": 0.6754802999203093,
+  "sec_per_epoch": 0.03216572856763378,
+  "infer_ms_per_sample": 0.053977000061422586,
+  "peak_mem_mb": 412.1171875,
+  "mem_kind": "cpu_rss_mb",
+  "test_acc__shuffle_time": 0.5600000023841858,
+  "test_acc__shuffle_channels": 0.6100000143051147,
+  "test_acc__drop_channels7": 0.47999998927116394
+}

@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "fcn_1000hz",
+  "model": "fcn_example",
+  "seed": 1,
+  "seq_len": 500,
+  "n_params": 29954,
+  "best_epoch": 20,
+  "epochs_run": 40,
+  "val_acc": 0.734375,
+  "test_acc": 0.6499999761581421,
+  "test_f1": 0.6496847162446202,
+  "test_loss": 0.6037689447402954,
+  "train_time_s": 5.4472064998117276,
+  "sec_per_epoch": 0.1361801624952932,
+  "infer_ms_per_sample": 0.18425800022669137,
+  "peak_mem_mb": 481.6953125,
+  "mem_kind": "cpu_rss_mb"
+}

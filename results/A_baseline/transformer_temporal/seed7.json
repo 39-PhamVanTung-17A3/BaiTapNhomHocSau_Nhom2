@@ -1,0 +1,22 @@
+{
+  "exp_name": "A_baseline",
+  "tag": "transformer_temporal",
+  "model": "transformer",
+  "seed": 7,
+  "seq_len": 50,
+  "n_params": 118530,
+  "best_epoch": 2,
+  "epochs_run": 22,
+  "val_acc": 0.5625,
+  "test_acc": 0.550000011920929,
+  "test_f1": 0.54995499549955,
+  "test_loss": 0.7376010417938232,
+  "train_time_s": 1.7605893000009019,
+  "sec_per_epoch": 0.08002678636367735,
+  "infer_ms_per_sample": 0.04206499999781954,
+  "peak_mem_mb": 442.28515625,
+  "mem_kind": "cpu_rss_mb",
+  "test_acc__shuffle_time": 0.49000000953674316,
+  "test_acc__shuffle_channels": 0.550000011920929,
+  "test_acc__drop_channels7": 0.5400000214576721
+}

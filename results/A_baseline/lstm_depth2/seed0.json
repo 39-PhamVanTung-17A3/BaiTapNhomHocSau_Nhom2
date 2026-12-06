@@ -1,0 +1,22 @@
+{
+  "exp_name": "A_baseline",
+  "tag": "lstm_depth2",
+  "model": "lstm",
+  "seed": 0,
+  "seq_len": 50,
+  "n_params": 147714,
+  "best_epoch": 3,
+  "epochs_run": 23,
+  "val_acc": 0.578125,
+  "test_acc": 0.5299999713897705,
+  "test_f1": 0.5242433444680635,
+  "test_loss": 0.701388418674469,
+  "train_time_s": 3.1197474999994483,
+  "sec_per_epoch": 0.13564119565214994,
+  "infer_ms_per_sample": 0.1338709999981802,
+  "peak_mem_mb": 473.56640625,
+  "mem_kind": "cpu_rss_mb",
+  "test_acc__shuffle_time": 0.5,
+  "test_acc__shuffle_channels": 0.5299999713897705,
+  "test_acc__drop_channels7": 0.44999998807907104
+}

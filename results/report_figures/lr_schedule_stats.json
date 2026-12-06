@@ -1,0 +1,17 @@
+{
+  "n_runs": 240,
+  "best_min": 1,
+  "best_median": 20.0,
+  "best_max": 61,
+  "best_q25": 14.0,
+  "best_q75": 29.0,
+  "stop_min": 21,
+  "stop_median": 40.0,
+  "stop_max": 81,
+  "lr_at_best_median": 0.0009135402871372809,
+  "lr_at_stop_median": 0.0006693689601226458,
+  "lr_at_best_max": 0.00034549150281252644,
+  "lr_at_stop_max": 9.549150281252633e-05,
+  "frac_best_le_30": 0.7708333333333334,
+  "channel_transformer_best_max": 7
+}

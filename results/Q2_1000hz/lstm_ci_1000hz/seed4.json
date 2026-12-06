@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "lstm_ci_1000hz",
+  "model": "lstm_ci",
+  "seed": 4,
+  "seq_len": 500,
+  "n_params": 149426,
+  "best_epoch": 8,
+  "epochs_run": 28,
+  "val_acc": 0.65625,
+  "test_acc": 0.49000000953674316,
+  "test_f1": 0.45599999999999996,
+  "test_loss": 0.7476188540458679,
+  "train_time_s": 50.772002999992765,
+  "sec_per_epoch": 1.813285821428313,
+  "infer_ms_per_sample": 2.171128999998473,
+  "peak_mem_mb": 3340.7021484375,
+  "mem_kind": "cuda_peak_mb"
+}

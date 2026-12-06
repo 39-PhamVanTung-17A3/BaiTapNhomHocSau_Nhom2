@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_length_sweep_official",
+  "tag": "transformer_no_attention_L200",
+  "model": "transformer_no_attention",
+  "seed": 7,
+  "seq_len": 200,
+  "n_params": 34818,
+  "best_epoch": 18,
+  "epochs_run": 38,
+  "val_acc": 0.703125,
+  "test_acc": 0.6399999856948853,
+  "test_f1": 0.6328029375764994,
+  "test_loss": 0.6760439872741699,
+  "train_time_s": 1.9692181003047153,
+  "sec_per_epoch": 0.05182152895538725,
+  "infer_ms_per_sample": 0.05093700019642711,
+  "peak_mem_mb": 498.90234375,
+  "mem_kind": "cpu_rss_mb"
+}

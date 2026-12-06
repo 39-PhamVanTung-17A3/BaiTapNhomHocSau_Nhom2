@@ -1,0 +1,42 @@
+{
+    "exp_name":  "A_baseline",
+    "source":  "ts",
+    "data_dir":  "data",
+    "bci":  {
+                "train_mat":  null,
+                "test_mat":  null,
+                "test_labels":  null
+            },
+    "seq_len":  null,
+    "val_ratio":  0.2,
+    "split_seed":  0,
+    "n_folds":  0,
+    "fold":  0,
+    "batch_size":  32,
+    "epochs":  100,
+    "patience":  20,
+    "lr":  0.001,
+    "weight_decay":  0.01,
+    "label_smoothing":  0.0,
+    "grad_clip":  1.0,
+    "scheduler":  "cosine",
+    "device":  "auto",
+    "out_dir":  "results_temporal_depth",
+    "model":  "lstm",
+    "tag":  "lstm_depth1_verified_config",
+    "perturbations":  [
+                          {
+                              "kind":  "shuffle_time"
+                          },
+                          {
+                              "kind":  "shuffle_channels"
+                          },
+                          {
+                              "kind":  "drop_channels",
+                              "k":  7
+                          }
+                      ],
+    "model_kwargs":  {
+                         "layers":  1
+                     }
+}

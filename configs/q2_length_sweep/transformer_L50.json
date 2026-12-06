@@ -1,0 +1,37 @@
+{
+    "exp_name":  "Q2_length_sweep",
+    "source":  "bci2_1000hz",
+    "data_dir":  "data",
+    "bci":  {
+                "train_mat":  "data/sp1s_aa_1000Hz.mat",
+                "test_mat":  "data/sp1s_aa_1000Hz.mat",
+                "test_labels":  "data/labels_data_set_iv.txt"
+            },
+    "seq_len":  50,
+    "val_ratio":  0.2,
+    "split_seed":  0,
+    "n_folds":  0,
+    "fold":  0,
+    "batch_size":  16,
+    "epochs":  100,
+    "patience":  20,
+    "lr":  0.001,
+    "weight_decay":  0.01,
+    "label_smoothing":  0.0,
+    "grad_clip":  1.0,
+    "scheduler":  "cosine",
+    "device":  "cuda",
+    "out_dir":  "results_gpu_verified",
+    "model":  "transformer",
+    "tag":  "transformer_L50",
+    "model_kwargs":  {
+                         "dropout":  0.2,
+                         "heads":  4,
+                         "patch_size":  10,
+                         "d_model":  64,
+                         "layers":  2
+                     },
+    "perturbations":  [
+
+                      ]
+}

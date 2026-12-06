@@ -1,0 +1,1538 @@
+{
+  "experiment": "Q2_length_sweep_official",
+  "complete": true,
+  "expected_runs": 200,
+  "json_runs": 200,
+  "expected_groups": 20,
+  "observed_groups": 20,
+  "expected_seeds_per_group": 10,
+  "complete_triplets": 200,
+  "groups": {
+    "lstm_L100": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "lstm_L1000": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "lstm_L200": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "lstm_L50": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "lstm_L500": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "tcn_L100": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "tcn_L1000": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "tcn_L200": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "tcn_L50": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "tcn_L500": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_L100": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_L1000": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_L200": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_L50": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_L500": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_no_attention_L100": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_no_attention_L1000": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_no_attention_L200": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_no_attention_L50": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    },
+    "transformer_no_attention_L500": {
+      "n_json": 10,
+      "n_complete_triplets": 10,
+      "seeds": [
+        {
+          "seed": 0,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 1,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 2,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 3,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 4,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 5,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 6,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 7,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 8,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        },
+        {
+          "seed": 9,
+          "json": true,
+          "checkpoint": true,
+          "predictions": true,
+          "complete": true
+        }
+      ]
+    }
+  },
+  "csv_outputs": {
+    "q2_length_sweep_per_seed.csv": 200,
+    "q2_length_sweep_summary.csv": 20,
+    "q2_length_sweep_partial.csv": 200
+  },
+  "note": "Completeness is based on file presence and JSON parsing; this does not independently validate model correctness or reproduce training."
+}

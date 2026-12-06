@@ -1,0 +1,23 @@
+{
+  "exp_name": "Q2_length_sweep",
+  "tag": "transformer_no_attention_L200",
+  "model": "transformer_no_attention",
+  "seed": 0,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu126",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "seq_len": 200,
+  "n_params": 34818,
+  "best_epoch": 60,
+  "epochs_run": 80,
+  "val_acc": 0.71875,
+  "test_acc": 0.6600000262260437,
+  "test_f1": 0.6587715776796468,
+  "test_loss": 1.0127655267715454,
+  "train_time_s": 7.090430900003412,
+  "sec_per_epoch": 0.08863038625004264,
+  "infer_ms_per_sample": 0.06727300000420655,
+  "peak_mem_mb": 22.49658203125,
+  "mem_kind": "cuda_peak_mb"
+}

@@ -1,0 +1,23 @@
+{
+  "exp_name": "Q2_length_sweep",
+  "tag": "transformer_L50",
+  "model": "transformer",
+  "seed": 9,
+  "device": "cuda",
+  "torch_version": "2.14.1+cu126",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "seq_len": 50,
+  "n_params": 118530,
+  "best_epoch": 15,
+  "epochs_run": 35,
+  "val_acc": 0.71875,
+  "test_acc": 0.6600000262260437,
+  "test_f1": 0.66,
+  "test_loss": 0.7317900657653809,
+  "train_time_s": 3.937613100004455,
+  "sec_per_epoch": 0.11250323142869872,
+  "infer_ms_per_sample": 0.04609600000549108,
+  "peak_mem_mb": 20.111328125,
+  "mem_kind": "cuda_peak_mb"
+}

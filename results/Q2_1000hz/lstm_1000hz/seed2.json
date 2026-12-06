@@ -1,0 +1,19 @@
+{
+  "exp_name": "Q2_1000hz",
+  "tag": "lstm_1000hz",
+  "model": "lstm",
+  "seed": 2,
+  "seq_len": 500,
+  "n_params": 147714,
+  "best_epoch": 46,
+  "epochs_run": 66,
+  "val_acc": 0.765625,
+  "test_acc": 0.7599999904632568,
+  "test_f1": 0.7596153846153846,
+  "test_loss": 1.1174789667129517,
+  "train_time_s": 886.7465922002448,
+  "sec_per_epoch": 13.435554427276436,
+  "infer_ms_per_sample": 1.3039559999015182,
+  "peak_mem_mb": 572.33984375,
+  "mem_kind": "cpu_rss_mb"
+}
